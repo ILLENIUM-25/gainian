@@ -1,0 +1,875 @@
+[
+  {
+    "question_id": "一-1",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "存储层次访问速度",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "184",
+        "data_index": 55,
+        "parsing_res_list_index": 19,
+        "json_position": "data[55][\"prunedResult\"][\"parsing_res_list\"][19]",
+        "block_id": 19,
+        "source_text": "寄存器是存储体系中最上层（速度最快，容量最小）的存储部件，是CPU内部配合控制"
+      }
+    ]
+  },
+  {
+    "question_id": "一-2",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "8 位补码整数范围",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "34",
+        "data_index": 44,
+        "parsing_res_list_index": 10,
+        "json_position": "data[44][\"prunedResult\"][\"parsing_res_list\"][10]",
+        "block_id": 10,
+        "source_text": "表2.1列出了8位字长的二进制编码与无符号整数及定点整数的原码、补码、反码和移码所代表真值的对应关系。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-3",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "IEEE 754 单精度格式",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "39",
+        "data_index": 49,
+        "parsing_res_list_index": 15,
+        "json_position": "data[49][\"prunedResult\"][\"parsing_res_list\"][15]",
+        "block_id": 15,
+        "source_text": "IEEE 754 单精度浮点数的编码格式如图 2.11 所示。其编码格式由三个字段构成：数符 s 为 1 位，尾数编码 f 为 23 位，阶码编码 e 为 8 位（含 1 位阶符），每字段的位模式如表 2.5 所示。"
+      },
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "40",
+        "data_index": 50,
+        "parsing_res_list_index": 8,
+        "json_position": "data[50][\"prunedResult\"][\"parsing_res_list\"][8]",
+        "block_id": 8,
+        "source_text": "（1）由于规定阶码真值 E=e-127，并且 0<e<255（即规定编码 e 在 +1～+254 内为正规数），因此阶码真值 E 的取值范围为 -126～+127。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-4",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "中等",
+    "knowledge_point": "Cache 平均访问时间",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "143",
+        "data_index": 14,
+        "parsing_res_list_index": 4,
+        "json_position": "data[14][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "$$ T=h\\times T_{\\mathrm{c}}+(1-h)\\times(T_{\\mathrm{c}}+T_{\\mathrm{M}})=T_{\\mathrm{c}}+(1-h)\\times T_{\\mathrm{M}} $$"
+      }
+    ]
+  },
+  {
+    "question_id": "一-5",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "直接映射 Cache",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "146",
+        "data_index": 17,
+        "parsing_res_list_index": 4,
+        "json_position": "data[17][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "$$ i=j\\bmod k $$"
+      }
+    ]
+  },
+  {
+    "question_id": "一-6",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "中等",
+    "knowledge_point": "PC 位数",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "219",
+        "data_index": 90,
+        "parsing_res_list_index": 12,
+        "json_position": "data[90][\"prunedResult\"][\"parsing_res_list\"][12]",
+        "block_id": 12,
+        "source_text": "（8）程序计数器PC，具有自动增量的功能，存放下条执行指令在主存中存储的地址。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-7",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "独立请求总线仲裁",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "340",
+        "data_index": 85,
+        "parsing_res_list_index": 11,
+        "json_position": "data[85][\"prunedResult\"][\"parsing_res_list\"][11]",
+        "block_id": 11,
+        "source_text": "独立请求方式的主要缺陷是，为了控制 n 个设备需要 2n 条 BR 线和 BG 线连接到仲裁器上。相比较而言，菊花链仲裁方式仅需 2 条线，轮询仲裁方式需 $ 1bn+2 $ 条线。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-8",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "中等",
+    "knowledge_point": "DMA 与中断",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "366",
+        "data_index": 111,
+        "parsing_res_list_index": 6,
+        "json_position": "data[111][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "从 DMA 过程可以看出，DMA 方式与中断方式是不同的。DMA 请求是对总线使用权的请求；而中断请求是对程序控制权的请求，它请求 CPU 从现行程序转向执行中断处理程序。CPU 响应 DMA 请求是在 CPU 周期（即总线周期）结束时；而"
+      }
+    ]
+  },
+  {
+    "question_id": "一-9",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "RISC 与 Load/Store 结构",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "201",
+        "data_index": 72,
+        "parsing_res_list_index": 18,
+        "json_position": "data[72][\"prunedResult\"][\"parsing_res_list\"][18]",
+        "block_id": 18,
+        "source_text": "1982年以后，一种新的称作精简指令集计算机（RISC）的结构出现了。基于RISC结构的指令系统都遵从RISC思想：①指令字定长；②使用Load/Store指令；③寻址方式有限；④指令数量有限。当时对指令系统的衡量标准也从汇编语言程序员的使"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "202",
+        "data_index": 73,
+        "parsing_res_list_index": 6,
+        "json_position": "data[73][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "（3）仅通过 Load 和 Store 指令访问主存。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-10",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "中等",
+    "knowledge_point": "扩展操作码",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "191",
+        "data_index": 62,
+        "parsing_res_list_index": 7,
+        "json_position": "data[62][\"prunedResult\"][\"parsing_res_list\"][7]",
+        "block_id": 7,
+        "source_text": "扩展操作码的设计原则如下："
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "191",
+        "data_index": 62,
+        "parsing_res_list_index": 8,
+        "json_position": "data[62][\"prunedResult\"][\"parsing_res_list\"][8]",
+        "block_id": 8,
+        "source_text": "（1）如果指令字长固定，则长地址码对应短操作码，操作码长度随地址码长度缩短而增加。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-11",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "CPU 时序层次",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "221",
+        "data_index": 92,
+        "parsing_res_list_index": 9,
+        "json_position": "data[92][\"prunedResult\"][\"parsing_res_list\"][9]",
+        "block_id": 9,
+        "source_text": "（3）指令周期：执行一条指令所用的时间。同样，若干个CPU周期组成一个指令周期，指令周期也可以设计为定长指令周期与不定长指令周期两种。"
+      }
+    ]
+  },
+  {
+    "question_id": "一-12",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "SMP 对称多处理器",
+    "sources": [
+      {
+        "file_name": "390_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "401",
+        "data_index": 22,
+        "parsing_res_list_index": 7,
+        "json_position": "data[22][\"prunedResult\"][\"parsing_res_list\"][7]",
+        "block_id": 7,
+        "source_text": "和所有的计算机系统一样，多处理器系统也必须有磁盘、网络适配器和其他的输入/输出设备。某些多处理器系统只有特定的几个CPU才能访问输入/输出设备，因此具有特殊的输入/输出管理。如果在一个系统中，每个CPU都能平等地访问所有的内存模块和输入/输"
+      }
+    ]
+  },
+  {
+    "question_id": "一-13",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "基础",
+    "knowledge_point": "磁记录方式",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "163",
+        "data_index": 34,
+        "parsing_res_list_index": 4,
+        "json_position": "data[34][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "从表 4.11 中的结果可以看出，NRZ、NRZ1 无自同步能力，因为当记录连续多个 0 或连续多个 1 时，无法直接从读出信号中提取出同步信号。其他记录方式有自同步能力。在 FM 和 PM 方式下，记录一位二进制数位最多需磁化方向改变 2"
+      }
+    ]
+  },
+  {
+    "question_id": "一-14",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "中等",
+    "knowledge_point": "组相联地址划分",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "138",
+        "data_index": 9,
+        "parsing_res_list_index": 7,
+        "json_position": "data[9][\"prunedResult\"][\"parsing_res_list\"][7]",
+        "block_id": 7,
+        "source_text": "（1）根据主存地址中的索引字段，按地址访问，读取全部4路地址映射表的第0行；同时，根据主存地址的索引、块内地址字段按地址访问，读取全部4路Cache第0块内部地址为24的字节数据。"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "134",
+        "data_index": 5,
+        "parsing_res_list_index": 3,
+        "json_position": "data[5][\"prunedResult\"][\"parsing_res_list\"][3]",
+        "block_id": 3,
+        "source_text": "组相联地址映射方式将相联比较的范围缩小到一组之内，在提供一定灵活度的同时，有效缩小了相联存储器的规模。但是，需要参与相联比较的标记（区号和组内块号）是主存地址中的不连续字段，这就增加了实现的难度。因此，在处理器内部 Cache 的具体实现中"
+      }
+    ]
+  },
+  {
+    "question_id": "一-15",
+    "type": "单项选择题",
+    "points": 2,
+    "difficulty": "中等",
+    "knowledge_point": "Amdahl 定律",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "24",
+        "data_index": 34,
+        "parsing_res_list_index": 5,
+        "json_position": "data[34][\"prunedResult\"][\"parsing_res_list\"][5]",
+        "block_id": 5,
+        "source_text": "Amdahl 定律是 20 世纪 60 年代由 IBM 360 系列计算机的主要设计者 Amdahl 提出的。其内容为：计算机系统中某一部件采用某种更快的执行方式后，整个系统性能的提高与这种执行方式的使用频率或占总执行时间的比例有关。Amd"
+      }
+    ]
+  },
+  {
+    "question_id": "二-1",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "局部性原理",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "129",
+        "data_index": 0,
+        "parsing_res_list_index": 6,
+        "json_position": "data[0][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "高速缓冲存储器的工作建立在程序及数据访问的局部性原理之上。对大量程序执行情况的分析表明：在一段较短的时间间隔内，程序集中在某一较小的主存地址空间上执行，这就是程序执行的局部性原理。同样，对数据的访问也存在局部性现象。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-2",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "中等",
+    "knowledge_point": "海明校验位数",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "58",
+        "data_index": 57,
+        "parsing_res_list_index": 27,
+        "json_position": "data[57][\"prunedResult\"][\"parsing_res_list\"][27]",
+        "block_id": 27,
+        "source_text": "Richard Hamming于1950年提出的海明码可以达到满足式(2.16)的最少的校验位数。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-3",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "多体交叉存储器",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "126",
+        "data_index": 136,
+        "parsing_res_list_index": 16,
+        "json_position": "data[136][\"prunedResult\"][\"parsing_res_list\"][16]",
+        "block_id": 16,
+        "source_text": "若要提高计算机主存系统的读写速度，除了改进主存储器芯片的实现方式和制造工艺、引入 Cache 等方法之外，还可以考虑引入并行主存系统，即将主存分为多个存储体（模块），使多个存储体轮流交叉或并行工作，从而提高主存系统整体的读写速度。这样的存储"
+      }
+    ]
+  },
+  {
+    "question_id": "二-4",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "RAID 名称",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "166",
+        "data_index": 37,
+        "parsing_res_list_index": 3,
+        "json_position": "data[37][\"prunedResult\"][\"parsing_res_list\"][3]",
+        "block_id": 3,
+        "source_text": "独立冗余磁盘阵列(Redundant Array of Independent Disk, RAID)是由美国加州大学伯克利分校的David A. Patterson教授在1988年提出的，简称为磁盘阵列。RAID一般是在SCSI（也有ID"
+      }
+    ]
+  },
+  {
+    "question_id": "二-5",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "中等",
+    "knowledge_point": "2x2 开关连接方式",
+    "sources": [
+      {
+        "file_name": "390_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "385",
+        "data_index": 6,
+        "parsing_res_list_index": 5,
+        "json_position": "data[6][\"prunedResult\"][\"parsing_res_list\"][5]",
+        "block_id": 5,
+        "source_text": "因为每个输入可与一个或两个输出相连，所以在输出端必须避免发生冲突。一对一和多映射是容许的，但不容许多对一映射。只容许一对一映射时，称为置换连接，并称此开关为2×2交叉开关。具有直通和交换两种功能的交换开关称为两功能开关，用一位控制信号控制。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-6",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "Flash 与 EEPROM",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "113",
+        "data_index": 123,
+        "parsing_res_list_index": 16,
+        "json_position": "data[123][\"prunedResult\"][\"parsing_res_list\"][16]",
+        "block_id": 16,
+        "source_text": "EEPROM 或 Flash 存储器（闪存）内部每个存储元电路也是由浮置栅场效应管构成的，且组织成阵列结构。EEPROM 与 EPROM 的主要不同是浮置栅场效应管有所不同。EEPROM 中的场效应管浮置栅极较薄，且外加了控制栅极。这种改造"
+      }
+    ]
+  },
+  {
+    "question_id": "二-7",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "流水线数据相关",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "303",
+        "data_index": 48,
+        "parsing_res_list_index": 17,
+        "json_position": "data[48][\"prunedResult\"][\"parsing_res_list\"][17]",
+        "block_id": 17,
+        "source_text": "典型的数据冒险有写后读(RAW)、读后写(WAR)和写后写(WAW)。假设两条指令i和j，i先进入流水线。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-8",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "中等",
+    "knowledge_point": "补码规格化尾数",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "36",
+        "data_index": 46,
+        "parsing_res_list_index": 18,
+        "json_position": "data[46][\"prunedResult\"][\"parsing_res_list\"][18]",
+        "block_id": 18,
+        "source_text": "根据规格化浮点数的定义，可以得到规格化尾数的数值范围如表2.3所示。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-9",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "中等",
+    "knowledge_point": "存储芯片容量扩展",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "123",
+        "data_index": 133,
+        "parsing_res_list_index": 3,
+        "json_position": "data[133][\"prunedResult\"][\"parsing_res_list\"][3]",
+        "block_id": 3,
+        "source_text": "内存条是个人计算机和高性能工作站、服务器的重要组成部分。由于个人计算机和高性能工作站、服务器的主存要求容量大、速度快（相对于外存）、功耗低且造价低廉，而动态随机访问存储器（DRAM）恰恰具备这些特点，因此这些计算机的主存无一例外地采用了DR"
+      }
+    ]
+  },
+  {
+    "question_id": "二-10",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "汉字 UTF-8 编码",
+    "sources": [
+      {
+        "file_name": "1_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "45",
+        "data_index": 55,
+        "parsing_res_list_index": 4,
+        "json_position": "data[55][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "例如，汉字“计”的码点为 U+8BA1，属于表2.8的第三行范围，编码为三个字节，“计”的UTF-8的编码为E8AEA1，其编码方法如图2.13所示。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-11",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "I/O 通道",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "370",
+        "data_index": 115,
+        "parsing_res_list_index": 5,
+        "json_position": "data[115][\"prunedResult\"][\"parsing_res_list\"][5]",
+        "block_id": 5,
+        "source_text": "利用 I/O 通道方式，CPU 可以将与 I/O 相关的任务交给 I/O 处理器（机），使计算机系统的性能得到大幅改善。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-12",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "虚拟存储器",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "148",
+        "data_index": 19,
+        "parsing_res_list_index": 9,
+        "json_position": "data[19][\"prunedResult\"][\"parsing_res_list\"][9]",
+        "block_id": 9,
+        "source_text": "解决上述问题的有效方案就是在存储体系中增加一个存储层，即虚拟存储器。虚拟存储器引入的初衷是用来解决主存容量与价格的矛盾，希望其速度保持与主存一致的同时容量和价格接近外存。"
+      }
+    ]
+  },
+  {
+    "question_id": "二-13",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "中断与 DMA 响应时机",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "366",
+        "data_index": 111,
+        "parsing_res_list_index": 6,
+        "json_position": "data[111][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "从 DMA 过程可以看出，DMA 方式与中断方式是不同的。DMA 请求是对总线使用权的请求；而中断请求是对程序控制权的请求，它请求 CPU 从现行程序转向执行中断处理程序。CPU 响应 DMA 请求是在 CPU 周期（即总线周期）结束时；而"
+      }
+    ]
+  },
+  {
+    "question_id": "二-14",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "DMA 响应时机",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "366",
+        "data_index": 111,
+        "parsing_res_list_index": 6,
+        "json_position": "data[111][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "从 DMA 过程可以看出，DMA 方式与中断方式是不同的。DMA 请求是对总线使用权的请求；而中断请求是对程序控制权的请求，它请求 CPU 从现行程序转向执行中断处理程序。CPU 响应 DMA 请求是在 CPU 周期（即总线周期）结束时；而"
+      }
+    ]
+  },
+  {
+    "question_id": "二-15",
+    "type": "填空题",
+    "points": 1,
+    "difficulty": "基础",
+    "knowledge_point": "Cache 目的",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "129",
+        "data_index": 0,
+        "parsing_res_list_index": 7,
+        "json_position": "data[0][\"prunedResult\"][\"parsing_res_list\"][7]",
+        "block_id": 7,
+        "source_text": "基于程序及数据访问的局部性原理，在 CPU 和主存之间（尽量靠近 CPU 的地方）设置一种容量比较小而速度高的存储器，将当前正在执行的程序和正在访问的数据放在其中。在程序运行时，不需要从慢速的主存中取指令和数据，而是直接访问这种高速小容量的"
+      }
+    ]
+  },
+  {
+    "question_id": "三-1",
+    "type": "简答题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "集中式总线仲裁比较",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "337",
+        "data_index": 82,
+        "parsing_res_list_index": 11,
+        "json_position": "data[82][\"prunedResult\"][\"parsing_res_list\"][11]",
+        "block_id": 11,
+        "source_text": "集中式仲裁采用一个中央总线仲裁器（也称为总线控制器），由它来决定总线上同时提出使用请求的主设备的总线使用优先级。许多系统将总线仲裁器置于CPU内部，也有些系统将其做成一个集成芯片。集中式仲裁有典型的三种方式：菊花链（Daisy Chaini"
+      },
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "338",
+        "data_index": 83,
+        "parsing_res_list_index": 3,
+        "json_position": "data[83][\"prunedResult\"][\"parsing_res_list\"][3]",
+        "block_id": 3,
+        "source_text": "图 8.11 所示为菊花链仲裁方式。该方式使用三个控制信号：总线请求 BR（Bus Request）、总线授权 BG（Bus Grant）、总线忙 BB（Bus Busy）。参与仲裁的所有总线设备的请求信号 BR 与 BR 线连接，当 BR"
+      },
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "339",
+        "data_index": 84,
+        "parsing_res_list_index": 5,
+        "json_position": "data[84][\"prunedResult\"][\"parsing_res_list\"][5]",
+        "block_id": 5,
+        "source_text": "在轮询（也称计数查询）仲裁方式中，先为每一个参与仲裁的设备分配唯一的设备地址，所有的设备地址是连续的，然后利用一组与所有设备直接连接的轮询计数（Poll-Count）线替代菊花链的BG线，如图8.12所示。所有设备的请求信号仍然接到公共的B"
+      },
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "340",
+        "data_index": 85,
+        "parsing_res_list_index": 11,
+        "json_position": "data[85][\"prunedResult\"][\"parsing_res_list\"][11]",
+        "block_id": 11,
+        "source_text": "独立请求方式的主要缺陷是，为了控制 n 个设备需要 2n 条 BR 线和 BG 线连接到仲裁器上。相比较而言，菊花链仲裁方式仅需 2 条线，轮询仲裁方式需 $ 1bn+2 $ 条线。"
+      }
+    ]
+  },
+  {
+    "question_id": "三-2",
+    "type": "简答题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "RISC 特点",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "201",
+        "data_index": 72,
+        "parsing_res_list_index": 18,
+        "json_position": "data[72][\"prunedResult\"][\"parsing_res_list\"][18]",
+        "block_id": 18,
+        "source_text": "1982年以后，一种新的称作精简指令集计算机（RISC）的结构出现了。基于RISC结构的指令系统都遵从RISC思想：①指令字定长；②使用Load/Store指令；③寻址方式有限；④指令数量有限。当时对指令系统的衡量标准也从汇编语言程序员的使"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "202",
+        "data_index": 73,
+        "parsing_res_list_index": 6,
+        "json_position": "data[73][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "（3）仅通过 Load 和 Store 指令访问主存。"
+      }
+    ]
+  },
+  {
+    "question_id": "三-3",
+    "type": "简答题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "DMA 工作过程",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "366",
+        "data_index": 111,
+        "parsing_res_list_index": 6,
+        "json_position": "data[111][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "从 DMA 过程可以看出，DMA 方式与中断方式是不同的。DMA 请求是对总线使用权的请求；而中断请求是对程序控制权的请求，它请求 CPU 从现行程序转向执行中断处理程序。CPU 响应 DMA 请求是在 CPU 周期（即总线周期）结束时；而"
+      },
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "366",
+        "data_index": 111,
+        "parsing_res_list_index": 6,
+        "json_position": "data[111][\"prunedResult\"][\"parsing_res_list\"][6]",
+        "block_id": 6,
+        "source_text": "从 DMA 过程可以看出，DMA 方式与中断方式是不同的。DMA 请求是对总线使用权的请求；而中断请求是对程序控制权的请求，它请求 CPU 从现行程序转向执行中断处理程序。CPU 响应 DMA 请求是在 CPU 周期（即总线周期）结束时；而"
+      }
+    ]
+  },
+  {
+    "question_id": "三-4",
+    "type": "简答题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "Cache 映射方式比较",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "146",
+        "data_index": 17,
+        "parsing_res_list_index": 4,
+        "json_position": "data[17][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "$$ i=j\\bmod k $$"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "138",
+        "data_index": 9,
+        "parsing_res_list_index": 7,
+        "json_position": "data[9][\"prunedResult\"][\"parsing_res_list\"][7]",
+        "block_id": 7,
+        "source_text": "（1）根据主存地址中的索引字段，按地址访问，读取全部4路地址映射表的第0行；同时，根据主存地址的索引、块内地址字段按地址访问，读取全部4路Cache第0块内部地址为24的字节数据。"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "134",
+        "data_index": 5,
+        "parsing_res_list_index": 3,
+        "json_position": "data[5][\"prunedResult\"][\"parsing_res_list\"][3]",
+        "block_id": 3,
+        "source_text": "组相联地址映射方式将相联比较的范围缩小到一组之内，在提供一定灵活度的同时，有效缩小了相联存储器的规模。但是，需要参与相联比较的标记（区号和组内块号）是主存地址中的不连续字段，这就增加了实现的难度。因此，在处理器内部 Cache 的具体实现中"
+      }
+    ]
+  },
+  {
+    "question_id": "三-5",
+    "type": "简答题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "微程序控制器基本思想",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "250",
+        "data_index": 121,
+        "parsing_res_list_index": 5,
+        "json_position": "data[121][\"prunedResult\"][\"parsing_res_list\"][5]",
+        "block_id": 5,
+        "source_text": "依据指令的功能，分析指令系统中每条指令的基本微操作，形成每条指令的执行流程，即指令微操作（微命令）序列。"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "250",
+        "data_index": 121,
+        "parsing_res_list_index": 15,
+        "json_position": "data[121][\"prunedResult\"][\"parsing_res_list\"][15]",
+        "block_id": 15,
+        "source_text": "控制存储器容量=微指令长度×（平均微程序长度（微指令数）/一条指令）×指令数（6.5）"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "244",
+        "data_index": 115,
+        "parsing_res_list_index": 10,
+        "json_position": "data[115][\"prunedResult\"][\"parsing_res_list\"][10]",
+        "block_id": 10,
+        "source_text": "垂直型微指令与水平型微指令的不同之处在于它们控制域的编码方法不同。"
+      }
+    ]
+  },
+  {
+    "question_id": "三-6",
+    "type": "简答题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "并行处理与多处理器",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "311",
+        "data_index": 56,
+        "parsing_res_list_index": 13,
+        "json_position": "data[56][\"prunedResult\"][\"parsing_res_list\"][13]",
+        "block_id": 13,
+        "source_text": "典型的多发射处理器有超标量处理器（Superscalar Processor）、超流水处理器（Superpipelining Processor）和超长指令字（Very Long Instruction Word，VLIW）处理器。超标量处"
+      },
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "312",
+        "data_index": 57,
+        "parsing_res_list_index": 2,
+        "json_position": "data[57][\"prunedResult\"][\"parsing_res_list\"][2]",
+        "block_id": 2,
+        "source_text": "期可以发射多条指令，静态调度超标量处理器使用按序执行指令，动态调度超标量处理器使用乱序执行指令。许多超标量处理器的动态发射决策包括动态流水线调度，其硬件支持对指令执行顺序进行重新排序，选择在指定时钟周期中执行哪些指令，同时尽量避免流水线中的"
+      },
+      {
+        "file_name": "390_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "401",
+        "data_index": 22,
+        "parsing_res_list_index": 7,
+        "json_position": "data[22][\"prunedResult\"][\"parsing_res_list\"][7]",
+        "block_id": 7,
+        "source_text": "和所有的计算机系统一样，多处理器系统也必须有磁盘、网络适配器和其他的输入/输出设备。某些多处理器系统只有特定的几个CPU才能访问输入/输出设备，因此具有特殊的输入/输出管理。如果在一个系统中，每个CPU都能平等地访问所有的内存模块和输入/输"
+      }
+    ]
+  },
+  {
+    "question_id": "四-1",
+    "type": "综合计算题",
+    "points": 10,
+    "difficulty": "较难",
+    "knowledge_point": "Cache 地址划分、命中判断与平均访问时间",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "146",
+        "data_index": 17,
+        "parsing_res_list_index": 4,
+        "json_position": "data[17][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "$$ i=j\\bmod k $$"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "143",
+        "data_index": 14,
+        "parsing_res_list_index": 4,
+        "json_position": "data[14][\"prunedResult\"][\"parsing_res_list\"][4]",
+        "block_id": 4,
+        "source_text": "$$ T=h\\times T_{\\mathrm{c}}+(1-h)\\times(T_{\\mathrm{c}}+T_{\\mathrm{M}})=T_{\\mathrm{c}}+(1-h)\\times T_{\\mathrm{M}} $$"
+      }
+    ]
+  },
+  {
+    "question_id": "五-1",
+    "type": "微操作 / 微命令题",
+    "points": 10,
+    "difficulty": "较难",
+    "knowledge_point": "微操作序列与字段译码",
+    "sources": [
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "232",
+        "data_index": 103,
+        "parsing_res_list_index": 10,
+        "json_position": "data[103][\"prunedResult\"][\"parsing_res_list\"][10]",
+        "block_id": 10,
+        "source_text": "解 Mread 出现在取指子周期的 $ T_{2} $ 节拍，出现在指令“MOV R0, X”执行子周期的 $ T_{2} $ 节拍，出现在指令“SUB R0, (X)”执行子周期的 $ T_{2} $ 和 $ T_{4} $ 节拍，出现在"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "229",
+        "data_index": 100,
+        "parsing_res_list_index": 3,
+        "json_position": "data[100][\"prunedResult\"][\"parsing_res_list\"][3]",
+        "block_id": 3,
+        "source_text": "正常工作，其中一部分控制信号描述如下： PC $ _{in} $为程序计数器的锁存输入控制信号； PC $ _{out} $为程序计数器的输出允许控制信号； PC+1为程序计数器的自动增量（如自动加I）控制信号； IR $ _{in} $为"
+      },
+      {
+        "file_name": "140_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "250",
+        "data_index": 121,
+        "parsing_res_list_index": 8,
+        "json_position": "data[121][\"prunedResult\"][\"parsing_res_list\"][8]",
+        "block_id": 8,
+        "source_text": "其次，对每一类中的微命令进行相容性与互斥性检查。微命令分类结果要满足：同一类的微命令是互斥的，不同类的微命令是相容的。"
+      }
+    ]
+  },
+  {
+    "question_id": "六-1",
+    "type": "流水线或 Cache 综合题",
+    "points": 5,
+    "difficulty": "中等",
+    "knowledge_point": "5 级流水线性能计算",
+    "sources": [
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "321",
+        "data_index": 66,
+        "parsing_res_list_index": 15,
+        "json_position": "data[66][\"prunedResult\"][\"parsing_res_list\"][15]",
+        "block_id": 15,
+        "source_text": "（2）计算该流水线实际的吞吐率、加速比和效率。"
+      },
+      {
+        "file_name": "266_PDFsam_计算机组成与系统结构（第二版）.pdf_by_PaddleOCR-VL-1.6.json",
+        "page": "294",
+        "data_index": 39,
+        "parsing_res_list_index": 23,
+        "json_position": "data[39][\"prunedResult\"][\"parsing_res_list\"][23]",
+        "block_id": 23,
+        "source_text": "最大吞吐率取决于流水线中最慢一段所需的时间，所以该段成为流水线的瓶颈。消除瓶颈的方法有："
+      }
+    ]
+  }
+]
