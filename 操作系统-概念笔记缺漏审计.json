@@ -1,0 +1,33 @@
+{
+  "textbook_pages": 424,
+  "json_blocks_total": 6917,
+  "summary_coordinates": 4403,
+  "uncovered_blocks_total": 2514,
+  "category_counts": {
+    "non_concept_page_artifact": 837,
+    "image_placeholder": 232,
+    "heading_not_card": 1169,
+    "low_value_residual": 32,
+    "too_short_or_empty": 139,
+    "directory_or_toc": 10,
+    "exercise_or_reference": 95
+  },
+  "uncovered_label_counts": {
+    "header": 412,
+    "image": 232,
+    "doc_title": 2,
+    "footer": 5,
+    "text": 197,
+    "paragraph_title": 910,
+    "content": 8,
+    "number": 419,
+    "figure_title": 313,
+    "chart": 11,
+    "algorithm": 1,
+    "vision_footnote": 1,
+    "table": 2,
+    "footer_image": 1
+  },
+  "actionable_gap_count": 0,
+  "actionable_gaps": []
+}
